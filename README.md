@@ -1,3 +1,5 @@
+പുതിയ README (ഇത് പഴയതിനു മേൽ പേസ്റ്റ് ചെയ്യുക):
+
 # Ask My Notes
 
 Ask questions about your own PDFs and get answers with the exact sources.
@@ -11,8 +13,9 @@ Upload a document, ask anything, and the app answers using only what is inside t
 - Source chunks shown under every answer
 
 ## Tech stack
-- Backend: Python, FastAPI, PDF parsing, vector search over text chunks
-- LLM: Groq API
+- Backend: Python, FastAPI, uvicorn
+- Search: ChromaDB vector store over 800-character chunks
+- LLM: Groq
 - Frontend: React + Vite
 
 ## Run it locally
@@ -20,14 +23,14 @@ Upload a document, ask anything, and the app answers using only what is inside t
 ### 1. Backend
     cd backend
     python -m venv venv
-    venv\Scripts\Activate.ps1
+    venv\Scripts\activate
     pip install -r requirements.txt
 
 Create a file named .env inside backend with one line:
     GROQ_API_KEY=your_key_here
 
 Then start the backend:
-    python -m uvicorn main:app --reload
+    uvicorn main:app --reload
 
 Backend runs at http://localhost:8000
 
