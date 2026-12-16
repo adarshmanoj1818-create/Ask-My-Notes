@@ -45,3 +45,6 @@ Open http://localhost:5173
 
 ## Note
 You need your own free Groq API key from https://console.groq.com/keys
+## Screenshot
+
+![Ask My Notes](IMG-20261216-WA0049.jpg)
