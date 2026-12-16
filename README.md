@@ -41,9 +41,7 @@ Backend runs at http://localhost:8000
 
 Open http://localhost:5173
 
-## Screenshot
 
-![Ask My Notes](screenshot.png)
 
 ## Note
 You need your own free Groq API key from https://console.groq.com/keys
