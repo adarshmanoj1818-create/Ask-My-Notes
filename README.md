@@ -1,4 +1,4 @@
-
+Built by Adarsh Manoj (MCA, Adi Shankara Institute of Engineering and Technology) as part of the TECHYSPOT AI and Agentic Systems workshop, December 2026.
 
 # Ask My Notes
 
